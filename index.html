@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cải cách hành chính nhà nước ở Hàn Quốc - Tiểu luận</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Định dạng phong cách học thuật chuẩn Việt Nam */
+        @import url('https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+        
+        body {
+            font-family: 'Tinos', 'Times New Roman', serif;
+            background-color: #f3f4f6;
+            color: #111827;
+        }
+        
+        .paper {
+            max-width: 210mm; /* A4 width */
+            margin: 2rem auto;
+            background-color: white;
+            padding: 2.5cm 2cm;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            line-height: 1.5;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            color: #000;
+        }
+
+        .cover-page {
+            text-align: center;
+            min-height: 250mm;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .text-justify {
+            text-align: justify;
+        }
+
+        .indent > p {
+            text-indent: 1.27cm;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Định dạng cho in ấn */
+        @media print {
+            body {
+                background-color: white;
+            }
+            .paper {
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+                max-width: 100%;
+            }
+            .no-print {
+                display: none;
+            }
+            .page-break {
+                page-break-before: always;
+            }
+            a {
+                text-decoration: none;
+                color: black;
+            }
+        }
+        
+        /* Smooth scrolling for TOC */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        .toc-link {
+            display: block;
+            padding: 0.25rem 0;
+            color: #1a56db;
+            text-decoration: none;
+        }
+        .toc-link:hover {
+            text-decoration: underline;
+        }
+        .toc-level-1 { font-weight: bold; margin-top: 0.5rem; }
+        .toc-level-2 { margin-left: 1.5rem; }
+        .toc-level-3 { margin-left: 3rem; font-style: italic; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Thanh công cụ điều khiển -->
+    <div class="fixed top-0 left-0 w-full bg-blue-900 text-white p-3 shadow-md no-print z-50 flex justify-between items-center">
+        <div class="font-bold">📄 Trình xem Báo cáo Học thuật</div>
+        <button onclick="window.print()" class="bg-white text-blue-900 px-4 py-1 rounded font-semibold hover:bg-gray-200 transition">
+            🖨️ In / Lưu PDF
+        </button>
+    </div>
+
+    <div class="paper mt-16 text-justify text-lg relative">
+
+        <!-- TRANG BÌA -->
+        <div class="cover-page page-break">
+            <div>
+                <h3 class="text-xl font-bold uppercase mb-1">HỌC VIỆN HÀNH CHÍNH VÀ QUẢN TRỊ CÔNG</h3>
+                <h3 class="text-xl font-bold uppercase">PHÂN HIỆU HỌC VIỆN HÀNH CHÍNH VÀ QUẢN TRỊ CÔNG<br>TẠI THÀNH PHỐ ĐÀ NẴNG</h3>
+                <p class="font-bold mt-2">***</p>
+                
+                <div class="my-10 flex justify-center">
+                    <img src="Untitled.png" alt="Logo Học viện Hành chính" class="h-40 w-auto object-contain border-none">
+                </div>
+            </div>
+
+            <div class="my-12">
+                <p class="text-xl font-bold uppercase mb-4">TÊN CHỦ ĐỀ</p>
+                <h1 class="text-3xl font-bold uppercase leading-snug mb-8 text-blue-900">
+                    CẢI CÁCH HÀNH CHÍNH NHÀ NƯỚC Ở HÀN QUỐC VÀ GIÁ TRỊ THAM KHẢO CHO VIỆT NAM
+                </h1>
+                <p class="text-xl font-bold uppercase">TIỂU LUẬN KẾT PHÚC HỌC PHẦN</p>
+            </div>
+
+            <div class="text-left max-w-sm mx-auto mb-12 text-lg leading-loose">
+                <p><strong>Học phần:</strong> Cải cách hành chính nhà nước</p>
+                <p><strong>Chủ đề:</strong> 4</p>
+                <p><strong>Mã phách:</strong> ……………………….</p>
+            </div>
+
+            <div>
+                <p class="font-bold text-lg">Đà Nẵng - 2026</p>
+            </div>
+        </div>
+
+        <!-- LỜI CAM ĐOAN -->
+        <div class="page-break pt-10" id="cam-doan">
+            <h2 class="text-2xl font-bold text-center uppercase mb-6">LỜI CAM ĐOAN</h2>
+            <div class="indent">
+                <p>Tôi xin cam đoan đề tài "Cải cách hành chính nhà nước ở Hàn Quốc và giá trị tham khảo cho Việt Nam" là công trình nghiên cứu cá nhân của tôi trong suốt thời gian qua. Mọi số liệu sử dụng phân tích trong đề tài và kết quả nghiên cứu là do tôi tự tìm hiểu, phân tích một cách khách quan, trung thực từ thực tiễn, đều có nguồn gốc rõ ràng và chưa được sao chép, công bố dưới bất kỳ hình thức nào. Tất cả những tham khảo và kế thừa đều được trích dẫn và tham chiếu đầy đủ. Tôi xin chịu hoàn toàn trách nhiệm nếu có sự không trung thực về thông tin sử dụng trong đề tài này.</p>
+                <p>Tôi xin chân thành cảm ơn!</p>
+            </div>
+            <div class="text-right mt-8 pr-12">
+                <p class="font-bold">Sinh viên thực hiện</p>
+                <p class="italic text-gray-500 mt-16">(Ký và ghi rõ họ tên)</p>
+            </div>
+        </div>
+
+        <!-- MỤC LỤC -->
+        <div class="page-break pt-10 bg-gray-50 p-8 border rounded-lg border-gray-200 mt-10" id="muc-luc">
+            <h2 class="text-2xl font-bold text-center uppercase mb-6">MỤC LỤC</h2>
+            <div class="text-base leading-relaxed">
+                <a href="#cam-doan" class="toc-link toc-level-1">LỜI CAM ĐOAN</a>
+                <a href="#mo-dau" class="toc-link toc-level-1">PHẦN MỞ ĐẦU</a>
+                <a href="#md-1" class="toc-link toc-level-2">1. Lý do chọn đề tài</a>
+                <a href="#md-2" class="toc-link toc-level-2">2. Mục tiêu và nhiệm vụ nghiên cứu</a>
+                <a href="#md-3" class="toc-link toc-level-2">3. Đối tượng và phạm vi nghiên cứu</a>
+                <a href="#md-4" class="toc-link toc-level-2">4. Phương pháp nghiên cứu</a>
+                <a href="#md-5" class="toc-link toc-level-2">5. Bố cục của tiểu luận</a>
+                
+                <a href="#noi-dung" class="toc-link toc-level-1">PHẦN NỘI DUNG</a>
+                <a href="#chuong-1" class="toc-link toc-level-1">Chương 1: CƠ SỞ LÝ LUẬN VỀ CẢI CÁCH HÀNH CHÍNH NHÀ NƯỚC</a>
+                <a href="#c1-1" class="toc-link toc-level-2">1.1. Khái niệm và bản chất của cải cách hành chính nhà nước</a>
+                <a href="#c1-2" class="toc-link toc-level-2">1.2. Các nội dung trọng tâm trong cải cách hành chính nhà nước</a>
+                <a href="#c1-2-1" class="toc-link toc-level-3">1.2.1. Cải cách thể chế</a>
+                <a href="#c1-2-2" class="toc-link toc-level-3">1.2.2. Cải cách thủ tục hành chính</a>
+                <a href="#c1-2-3" class="toc-link toc-level-3">1.2.3. Cải cách tổ chức bộ máy hành chính</a>
+                <a href="#c1-2-4" class="toc-link toc-level-3">1.2.4. Cải cách chế độ công vụ</a>
+                <a href="#c1-2-5" class="toc-link toc-level-3">1.2.5. Cải cách tài chính công</a>
+                <a href="#c1-2-6" class="toc-link toc-level-3">1.2.6. Xây dựng và phát triển Chính phủ điện tử, Chính phủ số</a>
+                <a href="#c1-3" class="toc-link toc-level-2">1.3. Các yếu tố tác động đến quá trình cải cách hành chính nhà nước</a>
+                
+                <a href="#chuong-2" class="toc-link toc-level-1">Chương 2: THỰC TIỄN CẢI CÁCH HÀNH CHÍNH NHÀ NƯỚC Ở HÀN QUỐC</a>
+                <a href="#c2-1" class="toc-link toc-level-2">2.1. Khái quát về nền hành chính nhà nước và bộ máy công quyền Hàn Quốc</a>
+                <a href="#c2-2" class="toc-link toc-level-2">2.2. Phân tích thực tiễn công tác cải cách hành chính tại Hàn Quốc</a>
+                <a href="#c2-2-1" class="toc-link toc-level-3">2.2.1. Đột phá trong cải cách thể chế và thủ tục hành chính</a>
+                <a href="#c2-2-2" class="toc-link toc-level-3">2.2.2. Tái cơ cấu và tinh gọn tổ chức bộ máy hành chính</a>
+                <a href="#c2-2-3" class="toc-link toc-level-3">2.2.3. Đổi mới quản trị nguồn nhân lực và chế độ công vụ</a>
+                <a href="#c2-2-4" class="toc-link toc-level-3">2.2.4. Tăng cường hiệu quả trong cải cách tài chính công</a>
+                <a href="#c2-2-5" class="toc-link toc-level-3">2.2.5. Tiên phong xây dựng Chính phủ điện tử và Chính phủ số</a>
+                <a href="#c2-3" class="toc-link toc-level-2">2.3. Đánh giá chung về công cuộc cải cách hành chính ở Hàn Quốc</a>
+                <a href="#c2-3-1" class="toc-link toc-level-3">2.3.1. Những thành tựu nổi bật</a>
+                <a href="#c2-3-2" class="toc-link toc-level-3">2.3.2. Một số hạn chế và thách thức</a>
+                <a href="#c2-3-3" class="toc-link toc-level-3">2.3.3. Nguyên nhân của những hạn chế</a>
+
+                <a href="#chuong-3" class="toc-link toc-level-1">Chương 3: GIÁ TRỊ THAM KHẢO VÀ KIẾN NGHỊ ĐỐI VỚI VIỆT NAM</a>
+                <a href="#c3-1" class="toc-link toc-level-2">3.1. Bài học kinh nghiệm từ thực tiễn cải cách hành chính nhà nước ở Hàn Quốc</a>
+                <a href="#c3-2" class="toc-link toc-level-2">3.2. Một số kiến nghị nhằm nâng cao hiệu quả cải cách hành chính nhà nước tại Việt Nam</a>
+                <a href="#c3-2-1" class="toc-link toc-level-3">3.2.1. Tiếp tục hoàn thiện sắp xếp bộ máy hành chính tinh gọn, hiệu lực</a>
+                <a href="#c3-2-2" class="toc-link toc-level-3">3.2.2. Đổi mới cơ chế đánh giá năng lực cán bộ, công chức</a>
+                <a href="#c3-2-3" class="toc-link toc-level-3">3.2.3. Đẩy nhanh đồng bộ hóa và kết nối cơ sở dữ liệu quốc gia</a>
+                <a href="#c3-2-4" class="toc-link toc-level-3">3.2.4. Lấy sự hài lòng của người dân làm thước đo hiệu quả cải cách</a>
+
+                <a href="#ket-luan" class="toc-link toc-level-1">PHẦN KẾT LUẬN</a>
+                <a href="#tai-lieu" class="toc-link toc-level-1">TÀI LIỆU THAM KHẢO</a>
+            </div>
+        </div>
+
+        <!-- PHẦN MỞ ĐẦU -->
+        <div class="page-break pt-10" id="mo-dau">
+            <h2 class="text-2xl font-bold text-center uppercase mb-6">PHẦN MỞ ĐẦU</h2>
+            
+            <h3 class="text-lg font-bold mt-4 mb-2" id="md-1">1. Lý do chọn đề tài</h3>
+            <div class="indent">
+                <p>Trong bối cảnh hội nhập quốc tế sâu rộng và cuộc Cách mạng công nghiệp lần thứ tư đang diễn ra mạnh mẽ, yêu cầu xây dựng một nền hành chính hiện đại, hiệu lực, hiệu quả ngày càng trở nên cấp thiết đối với Việt Nam. Những năm gần đây, Đảng và Nhà nước đã triển khai nhiều chủ trương, chính sách nhằm đẩy mạnh cải cách hành chính, xây dựng Chính phủ số, phát triển chính quyền số và nâng cao chất lượng phục vụ người dân, doanh nghiệp. Đặc biệt, việc thực hiện Chương trình tổng thể cải cách hành chính nhà nước giai đoạn 2021–2030 đã tạo ra nhiều chuyển biến tích cực trong hoạt động quản lý nhà nước.</p>
+                <p>Tuy nhiên, bên cạnh những kết quả đạt được, công tác cải cách hành chính ở Việt Nam vẫn còn một số hạn chế như thủ tục hành chính ở một số lĩnh vực còn phức tạp; việc ứng dụng công nghệ số chưa đồng bộ; chất lượng đội ngũ cán bộ, công chức ở một số nơi chưa đáp ứng yêu cầu; hiệu quả cung cấp dịch vụ công trực tuyến còn chưa tương xứng với tiềm năng. Những vấn đề này đòi hỏi Việt Nam phải tiếp tục nghiên cứu, học hỏi kinh nghiệm từ các quốc gia có nền hành chính phát triển để tìm ra các giải pháp phù hợp.</p>
+                <p>Hàn Quốc được đánh giá là một trong những quốc gia thành công trong cải cách hành chính nhà nước. Từ một quốc gia có nhiều khó khăn sau chiến tranh, Hàn Quốc đã vươn lên trở thành nền kinh tế phát triển với hệ thống hành chính hiện đại, hiệu quả và minh bạch. Đặc biệt, những thành tựu trong xây dựng Chính phủ điện tử, Chính phủ số, cải cách thủ tục hành chính và nâng cao chất lượng dịch vụ công đã đưa Hàn Quốc trở thành hình mẫu được nhiều quốc gia trên thế giới tham khảo.</p>
+                <p>Xuất phát từ những lý do trên, tác giả lựa chọn đề tài <strong>"Cải cách hành chính nhà nước ở Hàn Quốc và giá trị tham khảo cho Việt Nam"</strong> nhằm nghiên cứu những kinh nghiệm cải cách hành chính của Hàn Quốc, từ đó rút ra những bài học và giá trị tham khảo có thể vận dụng vào quá trình cải cách hành chính nhà nước ở Việt Nam trong giai đoạn hiện nay.</p>
+            </div>
+
+            <h3 class="text-lg font-bold mt-6 mb-2" id="md-2">2. Mục tiêu và nhiệm vụ nghiên cứu</h3>
+            <div class="indent">
+                <p><strong>- Mục tiêu nghiên cứu:</strong> Hiểu rõ những nội dung cải cách, kết quả đạt được và các yếu tố góp phần tạo nên thành công của nền hành chính Hàn Quốc. Từ đó, rút ra những giá trị tham khảo nhằm góp phần nâng cao hiệu quả cải cách hành chính nhà nước ở Việt Nam trong giai đoạn hiện nay.</p>
+                <p><strong>- Nhiệm vụ nghiên cứu:</strong></p>
+                <ul class="list-disc ml-16 mb-4">
+                    <li>Hệ thống hóa cơ sở lý luận về cải cách hành chính nhà nước.</li>
+                    <li>Phân tích thực tiễn cải cách hành chính nhà nước ở Hàn Quốc. Qua đó, đánh giá những kết quả đạt được và những hạn chế trong quá trình cải cách hành chính nhà nước ở Hàn Quốc.</li>
+                    <li>Rút ra những giá trị tham khảo từ kinh nghiệm cải cách hành chính của Hàn Quốc nhằm nâng cao hiệu quả cải cách hành chính nhà nước ở Việt Nam.</li>
+                </ul>
+            </div>
+
+            <h3 class="text-lg font-bold mt-6 mb-2" id="md-3">3. Đối tượng và phạm vi nghiên cứu</h3>
+            <div class="indent">
+                <p><strong>- Đối tượng nghiên cứu:</strong> Hoạt động cải cách hành chính nhà nước ở Hàn Quốc.</p>
+                <p><strong>- Phạm vi nghiên cứu:</strong> Hàn Quốc - Việt Nam trong giai đoạn từ cải cách hành chính đến nay.</p>
+            </div>
+
+            <h3 class="text-lg font-bold mt-6 mb-2" id="md-4">4. Phương pháp nghiên cứu</h3>
+            <div class="indent">
+                <p><strong>- Phương pháp nghiên cứu tài liệu:</strong> Thu thập và nghiên cứu các sách, giáo trình, công trình nghiên cứu khoa học, văn bản pháp luật, báo cáo và tài liệu liên quan đến cải cách hành chính nhà nước ở Hàn Quốc và Việt Nam.</p>
+                <p><strong>- Phương pháp phân tích, tổng hợp:</strong> Phân tích các nội dung cải cách hành chính nhà nước ở Hàn Quốc, đồng thời tổng hợp các thông tin, số liệu và kết quả nghiên cứu để làm rõ những vấn đề lý luận và thực tiễn của đề tài.</p>
+                <p><strong>- Phương pháp so sánh:</strong> So sánh quá trình cải cách hành chính nhà nước ở Hàn Quốc với thực tiễn cải cách hành chính ở Việt Nam nhằm rút ra những giá trị tham khảo phù hợp.</p>
+            </div>
+
+            <h3 class="text-lg font-bold mt-6 mb-2" id="md-5">5. Bố cục của tiểu luận</h3>
+            <div class="indent">
+                <p>Ngoài lời cảm ơn, phần mở đầu, phần kết luận và danh mục tài liệu tham khảo; phần nội dung của bài tiểu luận bao gồm 03 chương:</p>
+                <ul class="list-disc ml-16 mb-4">
+                    <li><strong>Chương 1:</strong> Cơ sở lý luận về cải cách hành chính nhà nước.</li>
+                    <li><strong>Chương 2:</strong> Thực tiễn cải cách hành chính nhà nước ở Hàn Quốc.</li>
+                    <li><strong>Chương 3:</strong> Giá trị tham khảo và kiến nghị đối với Việt Nam.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="page-break pt-10" id="noi-dung">
+            <h1 class="text-3xl font-bold text-center uppercase mb-12">PHẦN NỘI DUNG</h1>
+            
+            <!-- CHƯƠNG 1 -->
+            <h2 class="text-2xl font-bold text-center uppercase mb-6" id="chuong-1">Chương 1<br>CƠ SỞ LÝ LUẬN VỀ CẢI CÁCH HÀNH CHÍNH NHÀ NƯỚC</h2>
+            
+            <h3 class="text-xl font-bold mt-6 mb-3" id="c1-1">1.1. Khái niệm và bản chất của cải cách hành chính nhà nước</h3>
+            <div class="indent">
+                <p>Theo góc độ khoa học hành chính, cải cách hành chính không phải là sự thay đổi bản chất của nền hành chính nhà nước mà là quá trình điều chỉnh, đổi mới các yếu tố như thể chế, tổ chức bộ máy, đội ngũ cán bộ, công chức, tài chính công và phương thức hoạt động nhằm nâng cao chất lượng quản lý nhà nước.[3]</p>
+                <p>Theo PGS.TS. Nguyễn Hữu Hải, cải cách hành chính nhà nước là quá trình thay đổi có chủ định nhằm hoàn thiện một hoặc một số bộ phận cấu thành của nền hành chính nhà nước, làm cho nền hành chính hoạt động hiệu lực, hiệu quả hơn, đáp ứng yêu cầu phát triển kinh tế - xã hội và phục vụ nhân dân ngày càng tốt hơn.[2]</p>
+                <p>Từ những quan niệm trên có thể hiểu, cải cách hành chính nhà nước là quá trình đổi mới có kế hoạch đối với nền hành chính nhà nước nhằm xây dựng một nền hành chính dân chủ, chuyên nghiệp, hiện đại, hoạt động hiệu lực, hiệu quả và phục vụ tốt hơn nhu cầu của người dân và xã hội.</p>
+            </div>
+
+            <h3 class="text-xl font-bold mt-6 mb-3" id="c1-2">1.2. Các nội dung trọng tâm trong cải cách hành chính nhà nước</h3>
+            <div class="indent">
+                <p>Theo Mục 3 Nghị quyết 76/NQ-CP năm 2021, cải cách hành chính nhà nước giai đoạn 2021 - 2030 tập trung vào 6 nội dung cơ bản sau:</p>
+            </div>
+            
+            <h4 class="text-lg font-bold mt-4 mb-2 italic" id="c1-2-1">1.2.1. Cải cách thể chế</h4>
+            <div class="indent">
+                <p>Cải cách thể chế là một trong những nội dung trọng tâm của cải cách hành chính nhà nước, nhằm xây dựng và hoàn thiện hệ thống pháp luật, cơ chế và chính sách phù hợp với yêu cầu phát triển kinh tế - xã hội. Thể chế giữ vai trò là cơ sở pháp lý cho hoạt động của bộ máy hành chính nhà nước, đồng thời điều chỉnh các mối quan hệ giữa Nhà nước với công dân, tổ chức và các chủ thể khác trong xã hội. Nội dung của cải cách thể chế tập trung vào việc xây dựng hệ thống pháp luật đồng bộ, thống nhất, công khai, minh bạch và khả thi; hoàn thiện thể chế kinh tế thị trường; bảo đảm quyền và lợi ích hợp pháp của các chủ thể trong xã hội; đồng thời đổi mới cơ chế quản lý nhà nước theo hướng dân chủ, hiệu quả và phù hợp với yêu cầu hội nhập quốc tế.</p>
+                <p>Bên cạnh đó, cải cách thể chế còn hướng tới việc hoàn thiện các quy định về tổ chức và hoạt động của cơ quan hành chính nhà nước, xác định rõ trách nhiệm của các cơ quan công quyền, tăng cường trách nhiệm giải trình và phát huy quyền làm chủ của nhân dân. Thông qua đó, góp phần xây dựng Nhà nước pháp quyền, nâng cao hiệu lực, hiệu quả quản lý nhà nước và tạo môi trường thuận lợi cho sự phát triển bền vững của đất nước.</p>
+            </div>
+
+            <h4 class="text-lg font-bold mt-4 mb-2 italic" id="c1-2-2">1.2.2. Cải cách thủ tục hành chính</h4>
+            <div class="indent">
+                <p>Cải cách thủ tục hành chính là quá trình rà soát, đơn giản hóa và hoàn thiện các quy trình, thủ tục trong hoạt động quản lý nhà nước nhằm tạo điều kiện thuận lợi cho người dân, doanh nghiệp khi thực hiện các quyền và nghĩa vụ của mình. Đây là một trong những nội dung quan trọng của cải cách hành chính nhà nước, góp phần xây dựng nền hành chính công khai, minh bạch, hiệu quả và lấy người dân làm trung tâm phục vụ. Nội dung của cải cách thủ tục hành chính tập trung vào việc cắt giảm các thủ tục rườm rà, không cần thiết; đơn giản hóa hồ sơ, quy trình giải quyết công việc; tăng cường công khai, minh bạch trong giải quyết thủ tục hành chính; đồng thời đẩy mạnh ứng dụng công nghệ thông tin và chuyển đổi số trong cung cấp dịch vụ công.</p>
+                <p>Bên cạnh đó, việc tiếp nhận và xử lý các phản ánh, kiến nghị của cá nhân, tổ chức cũng là cơ sở quan trọng để hoàn thiện các quy định hành chính và nâng cao chất lượng phục vụ của cơ quan nhà nước. Việc thực hiện hiệu quả cải cách thủ tục hành chính không chỉ nâng cao hiệu lực, hiệu quả hoạt động của bộ máy hành chính nhà nước mà còn góp phần cải thiện môi trường đầu tư, kinh doanh, nâng cao năng lực cạnh tranh quốc gia và tăng cường mối quan hệ giữa Nhà nước với nhân dân.</p>
+            </div>
+
+            <h4 class="text-lg font-bold mt-4 mb-2 italic" id="c1-2-3">1.2.3. Cải cách tổ chức bộ máy hành chính</h4>
+            <div class="indent">
+                <p>Cải cách tổ chức bộ máy hành chính nhà nước là quá trình sắp xếp, kiện toàn cơ cấu tổ chức của các cơ quan hành chính theo hướng tinh gọn, hợp lý, hoạt động hiệu lực và hiệu quả. Nội dung này tập trung vào việc rà soát, điều chỉnh chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của các cơ quan hành chính nhà nước nhằm khắc phục tình trạng chồng chéo, trùng lặp trong thực hiện nhiệm vụ.</p>
+                <p>Bên cạnh đó, cải cách tổ chức bộ máy hành chính còn hướng đến đẩy mạnh phân cấp, phân quyền giữa các cấp chính quyền; nâng cao tính chủ động, trách nhiệm của các cơ quan hành chính nhà nước; đồng thời tăng cường công tác kiểm tra, giám sát để bảo đảm hiệu quả quản lý. Ngoài ra, việc đổi mới cơ chế hoạt động của các đơn vị sự nghiệp công lập theo hướng tăng cường quyền tự chủ, tự chịu trách nhiệm cũng là một nội dung quan trọng nhằm nâng cao chất lượng cung cấp dịch vụ công cho người dân và xã hội. Thông qua cải cách tổ chức bộ máy hành chính, Nhà nước hướng tới xây dựng một nền hành chính chuyên nghiệp, hiện đại, phục vụ người dân và doanh nghiệp ngày càng tốt hơn.</p>
+            </div>
+
+            <h4 class="text-lg font-bold mt-4 mb-2 italic" id="c1-2-4">1.2.4. Cải cách chế độ công vụ</h4>
+            <div class="indent">
+                <p>Cải cách chế độ công vụ là một trong những nội dung quan trọng của cải cách hành chính nhà nước, giữ vai trò động lực thúc đẩy nâng cao hiệu lực, hiệu quả hoạt động của nền hành chính. Nội dung này tập trung vào việc hoàn thiện các quy định về tuyển dụng, sử dụng, đào tạo, bồi dưỡng, đánh giá và đãi ngộ công chức nhằm xây dựng đội ngũ cán bộ, công chức có phẩm chất đạo đức, năng lực chuyên môn và tinh thần trách nhiệm cao. Bên cạnh đó, cải cách chế độ công vụ hướng đến đổi mới phương thức quản lý nguồn nhân lực công theo năng lực, kết quả thực thi nhiệm vụ và hiệu quả công việc, qua đó khuyến khích tính chủ động, sáng tạo và trách nhiệm của đội ngũ cán bộ, công chức trong thực thi công vụ, đáp ứng yêu cầu của nền hành chính hiện đại.</p>
+            </div>
+
+            <h4 class="text-lg font-bold mt-4 mb-2 italic" id="c1-2-5">1.2.5. Cải cách tài chính công</h4>
+            <div class="indent">
+                <p>Cải cách tài chính công là quá trình đổi mới cơ chế quản lý, phân bổ và sử dụng các nguồn lực tài chính của Nhà nước nhằm tăng cường hiệu quả quản lý tài chính, ngân sách nhà nước và sử dụng nguồn lực công một cách minh bạch và hiệu quả. Nội dung này hướng tới việc bảo đảm tính công khai, minh bạch, tăng cường trách nhiệm giải trình và sử dụng hiệu quả ngân sách nhà nước. Bên cạnh đó, cải cách tài chính công còn tập trung hoàn thiện các chính sách về thuế, tiền lương, bảo hiểm xã hội, bảo hiểm y tế; đổi mới cơ chế phân bổ ngân sách theo kết quả và chất lượng hoạt động thay vì dựa chủ yếu vào biên chế.</p>
+                <p>Đồng thời, đẩy mạnh xã hội hóa trong các lĩnh vực giáo dục, đào tạo, y tế, khoa học và công nghệ nhằm huy động hiệu quả các nguồn lực xã hội cho phát triển đất nước. Việc thực hiện cải cách tài chính công góp phần nâng cao hiệu quả quản lý nhà nước, bảo đảm sử dụng tiết kiệm, hợp lý các nguồn lực công, đồng thời tạo động lực cho tăng trưởng kinh tế và phát triển bền vững.</p>
+            </div>
+
+            <h4 class="text-lg font-bold mt-4 mb-2 italic" id="c1-2-6">1.2.6. Xây dựng và phát triển Chính phủ điện tử, Chính phủ số</h4>
+            <div class="indent">
+                <p>Mục tiêu là hiện đại hóa nền hành chính, tăng cường ứng dụng công nghệ thông tin trong quản lý và cung cấp dịch vụ công. Nội dung này tập trung vào việc ứng dụng công nghệ thông tin và công nghệ số trong hoạt động của các cơ quan nhà nước, thúc đẩy số hóa dữ liệu, cải tiến quy trình xử lý công việc và cung cấp dịch vụ công trực tuyến cho người dân, doanh nghiệp.</p>
+                <p>Việc phát triển Chính phủ điện tử, Chính phủ số góp phần nâng cao tính công khai, minh bạch, tăng cường khả năng kết nối, chia sẻ dữ liệu giữa các cơ quan nhà nước, đồng thời giảm chi phí và thời gian thực hiện thủ tục hành chính. Đây cũng là cơ sở để xây dựng nền hành chính hiện đại, chuyên nghiệp, hoạt động hiệu lực, hiệu quả và phục vụ người dân ngày càng tốt hơn trong bối cảnh chuyển đổi số hiện nay.</p>
+            </div>
+
+            <h3 class="text-xl font-bold mt-6 mb-3" id="c1-3">1.3. Các yếu tố tác động đến quá trình cải cách hành chính nhà nước</h3>
+            <div class="indent">
+                <p><strong>1.3.1. Yếu tố chính trị:</strong> Cải cách hành chính thường liên quan đến việc thay đổi cơ cấu tổ chức, chức năng, nhiệm vụ và phương thức hoạt động của các cơ quan nhà nước. Do đó, quá trình này chỉ có thể được thực hiện hiệu quả khi có sự lãnh đạo, chỉ đạo thống nhất và quyết tâm chính trị cao từ các cơ quan có thẩm quyền. Sự ổn định của hệ thống chính trị tạo điều kiện thuận lợi cho việc xây dựng các chiến lược cải cách dài hạn và bảo đảm tính liên tục trong quá trình thực hiện.</p>
+                <p><strong>1.3.2. Yếu tố thể chế và pháp luật:</strong> Hệ thống thể chế và pháp luật là cơ sở pháp lý cho hoạt động của nền hành chính nhà nước. Một hệ thống pháp luật đầy đủ, thống nhất và minh bạch sẽ tạo điều kiện thuận lợi cho việc thực hiện cải cách hành chính.</p>
+                <p><strong>1.3.3. Yếu tố nguồn nhân lực hành chính:</strong> Trình độ chuyên môn, kỹ năng quản lý, khả năng ứng dụng công nghệ và tinh thần trách nhiệm của công chức ảnh hưởng trực tiếp đến chất lượng cung cấp dịch vụ công và hiệu quả hoạt động của cơ quan hành chính nhà nước.</p>
+                <p><strong>1.3.4. Yếu tố kinh tế và nguồn lực tài chính:</strong> Là quá trình đòi hỏi nguồn lực lớn để đầu tư cho cơ sở vật chất, hạ tầng công nghệ, đào tạo nhân lực và triển khai các chương trình cải cách. Việc sử dụng nguồn lực tài chính một cách hợp lý, tiết kiệm và hiệu quả là điều kiện quan trọng bảo đảm tính bền vững của cải cách.</p>
+                <p><strong>1.3.5. Yếu tố khoa học và công nghệ:</strong> Sự phát triển của khoa học và công nghệ, đặc biệt là công nghệ thông tin và chuyển đổi số, đang tạo ra những thay đổi sâu sắc trong hoạt động quản lý nhà nước. Việc ứng dụng công nghệ trong cải cách hành chính góp phần tự động hóa quy trình xử lý công việc.</p>
+                <p><strong>1.3.6. Yếu tố người dân và xã hội:</strong> Trong nền hành chính hiện đại, người dân không chỉ là đối tượng thụ hưởng kết quả cải cách mà còn là chủ thể tham gia vào quá trình cải cách hành chính. Sự tham gia của các tổ chức xã hội, doanh nghiệp và cơ quan truyền thông trong việc giám sát hoạt động của bộ máy hành chính cũng góp phần nâng cao tính công khai, minh bạch.</p>
+            </div>
+
+            <!-- CHƯƠNG 2 -->
+            <div class="page-break"></div>
+            <h2 class="text-2xl font-bold text-center uppercase mb-6 mt-10" id="chuong-2">Chương 2<br>THỰC TIỄN CẢI CÁCH HÀNH CHÍNH NHÀ NƯỚC Ở HÀN QUỐC</h2>
+            
+            <h3 class="text-xl font-bold mt-6 mb-3" id="c2-1">2.1. Khái quát về nền hành chính nhà nước và bộ máy công quyền Hàn Quốc</h3>
+            <div class="indent">
+                <p>Hàn Quốc là quốc gia theo thể chế cộng hòa, áp dụng mô hình chính thể tổng thống theo Hiến pháp năm 1987. Trong bộ máy nhà nước, Tổng thống là người đứng đầu Nhà nước và đứng đầu cơ quan hành pháp, chịu trách nhiệm lãnh đạo và điều hành hoạt động của Chính phủ. Bên cạnh đó, Quốc hội thực hiện quyền lập pháp và hệ thống tòa án thực hiện quyền tư pháp, bảo đảm sự phân công quyền lực trong tổ chức và hoạt động của nhà nước.</p>
+                <p>Nền hành chính nhà nước Hàn Quốc được tổ chức theo hai cấp gồm chính quyền trung ương và chính quyền địa phương. Ở trung ương, bộ máy hành chính bao gồm Tổng thống, Thủ tướng Chính phủ, các bộ và các cơ quan hành chính trực thuộc Chính phủ. Các cơ quan này có nhiệm vụ xây dựng, tổ chức thực hiện chính sách và quản lý các lĩnh vực kinh tế, văn hóa, xã hội, quốc phòng và đối ngoại trên phạm vi cả nước. Ở địa phương, Hàn Quốc thực hiện chế độ tự quản địa phương với các đơn vị hành chính như thành phố đặc biệt, thành phố tự trị đặc biệt, thành phố trực thuộc trung ương, tỉnh và các đơn vị hành chính cấp cơ sở. Chính quyền địa phương được trao quyền tự chủ nhất định trong quản lý hành chính, phát triển kinh tế - xã hội và cung cấp dịch vụ công cho người dân.</p>
+                <p>Một trong những đặc điểm nổi bật của nền hành chính Hàn Quốc là đội ngũ công chức được tuyển dụng chủ yếu thông qua các kỳ thi cạnh tranh công khai, bảo đảm nguyên tắc tuyển dụng dựa trên năng lực và trình độ chuyên môn. Đồng thời, Hàn Quốc đặc biệt chú trọng công tác đào tạo, bồi dưỡng và đánh giá công chức nhằm nâng cao chất lượng nguồn nhân lực trong khu vực công. Bên cạnh đó, Hàn Quốc là một trong những quốc gia đi đầu trong việc ứng dụng công nghệ thông tin vào hoạt động quản lý nhà nước. Nền hành chính nhà nước Hàn Quốc đã tạo nền tảng quan trọng cho quá trình phát triển kinh tế - xã hội của đất nước.</p>
+            </div>
+
+            <h3 class="text-xl font-bold mt-6 mb-3" id="c2-2">2.2. Phân tích thực tiễn công tác cải cách hành chính tại Hàn Quốc</h3>
+            
+            <h4 class="text-lg font-bold mt-4 mb-2 italic" id="c2-2-1">2.2.1. Đột phá trong cải cách thể chế và thủ tục hành chính</h4>
+            <div class="indent">
+                <p>Sau cuộc khủng hoảng tài chính châu Á năm 1997, Hàn Quốc đẩy mạnh cải cách thể chế nhằm nâng cao năng lực cạnh tranh quốc gia. Một dấu mốc quan trọng là việc ban hành Luật khung về quy chế hành chính (Framework Act on Administrative Regulation) năm 1997, tạo cơ sở pháp lý cho việc rà soát, cắt giảm và kiểm soát các quy định hành chính. Trên cơ sở đó, Ủy ban Cải cách Quy chế hành chính trực thuộc Tổng thống được thành lập để đánh giá tính cần thiết của các quy định hành chính trước khi ban hành và giám sát quá trình cải cách. Kết quả của quá trình cải cách cho thấy hiệu quả rõ rệt. Theo số liệu nghiên cứu được công bố, trong giai đoạn 1997–2000, Hàn Quốc đã loại bỏ khoảng 58% các quy định hành chính không cần thiết hoặc không còn phù hợp khỏi hệ thống pháp luật.</p>
+                <p>Bên cạnh cải cách thể chế, Hàn Quốc đặc biệt chú trọng đơn giản hóa thủ tục hành chính. Năm 1998, nỗ lực cải tổ đã giúp loại bỏ 5.430 quy định trong thủ tục hành chính; Sang năm 1999, nỗ lực cải cách tiếp tục loại bỏ 503 quy định về thủ tục hành chính; đồng thời sửa đổi 570 quy định. Chính phủ triển khai cơ chế giải quyết thủ tục theo hướng tập trung, giảm số lượng giấy tờ và rút ngắn thời gian xử lý hồ sơ cho người dân, doanh nghiệp.</p>
+                <p>Ngoài ra, Hàn Quốc còn ban hành nhiều quy định nhằm tăng cường công khai, minh bạch và trách nhiệm giải trình của cơ quan công quyền. Sau quá trình dân chủ hóa năm 1987, các đạo luật quan trọng như Luật Thủ tục hành chính và Luật Công khai thông tin đã được triển khai, tạo cơ sở pháp lý cho người dân tiếp cận thông tin và giám sát hoạt động của cơ quan nhà nước.</p>
+            </div>
+
+            <h4 class="text-lg font-bold mt-4 mb-2 italic" id="c2-2-2">2.2.2. Tái cơ cấu và tinh gọn tổ chức bộ máy hành chính</h4>
+            <div class="indent">
+                <p>Giai đoạn cải cách mạnh mẽ đầu tiên diễn ra sau cuộc khủng hoảng tài chính châu Á năm 1997. Dưới thời Tổng thống Kim Dae-jung (1998–2003), Chính phủ Hàn Quốc thực hiện chương trình cải cách khu vực công quy mô lớn. Số lượng bộ và cơ quan ngang bộ ở cấp trung ương đã được giảm từ 43 xuống còn 31 cơ quan. Một dấu mốc quan trọng là cuộc cải cách tổ chức bộ máy năm 2008 dưới thời Tổng thống Lee Myung-bak. Thông qua việc sáp nhập và điều chỉnh chức năng của nhiều cơ quan hành chính, cơ cấu Chính phủ được thay đổi từ 17 bộ, 3 cơ quan ngang bộ và 18 cục xuống còn 17 bộ, 2 cơ quan ngang bộ và 16 cục.</p>
+                <p>Từ đầu những năm 2000 đến nay, cải cách tổ chức bộ máy tiếp tục được điều chỉnh theo hướng nâng cao hiệu quả quản trị công. Chính phủ Hàn Quốc chú trọng chuyển từ mô hình quản lý theo đầu vào sang quản lý theo kết quả đầu ra, tăng cường cơ chế đánh giá hiệu suất làm việc của các cơ quan hành chính. Song song với cải cách ở cấp trung ương, Hàn Quốc đẩy mạnh phân cấp, phân quyền cho chính quyền địa phương, giúp tăng tính chủ động của chính quyền địa phương, đồng thời giảm áp lực quản lý cho chính quyền trung ương.</p>
+                <p>Nhờ quá trình cải cách liên tục, bộ máy hành chính nhà nước Hàn Quốc từng bước được tổ chức theo hướng tinh gọn, giảm đầu mối trung gian, phân định rõ chức năng, nhiệm vụ và nâng cao hiệu quả quản lý.</p>
+            </div>
+
+            <h4 class="text-lg font-bold mt-4 mb-2 italic" id="c2-2-3">2.2.3. Đổi mới quản trị nguồn nhân lực và chế độ công vụ</h4>
+            <div class="indent">
+                <p>Hàn Quốc đã thực hiện cơ chế thi tuyển quốc gia nghiêm ngặt, cạnh tranh, công khai để tuyển chọn những người xuất sắc nhất vào bộ máy hành chính và để tuyển chọn quan chức, được thực hiện đối với bậc 9, bậc 7 và bậc 5. Bậc 5 là bậc khởi đầu của hệ thống công chức cấp cao. Năm 2008, khoảng 80% công chức cấp cao của Hàn Quốc bắt đầu sự nghiệp từ bậc 5. Cùng với cơ chế thi tuyển quốc gia nghiêm ngặt, Hàn Quốc cũng thực hiện cơ chế tuyển dụng đặc biệt, không qua thi tuyển nhằm bổ trợ, khắc phục những hạn chế của cơ chế thi tuyển quốc gia và nhắm tới tuyển chọn những chuyên gia, nhà khoa học tài năng đã được xã hội biết đến và thừa nhận. Điển hình như Ủy ban kế hoạch kinh tế tuyển chọn các chuyên gia kinh tế học ở Mỹ về, họ được giao toàn quyền hoạch định chiến lược.</p>
+                <p>Bên cạnh việc đổi mới công tác tuyển dụng, Hàn Quốc đặc biệt chú trọng đào tạo và phát triển nguồn nhân lực hành chính. Nhiều chương trình đào tạo được thực hiện thông qua các cơ sở chuyên trách như Viện Phát triển nguồn nhân lực quốc gia (NHI).</p>
+                <p>Một nội dung quan trọng khác của cải cách công vụ ở Hàn Quốc là đổi mới cơ chế đánh giá và quản lý công chức theo kết quả thực hiện nhiệm vụ. Từ cuối những năm 1990, Chính phủ từng bước áp dụng hệ thống đánh giá thành tích công vụ dựa trên hiệu quả công việc thay cho phương thức đánh giá chủ yếu dựa vào thâm niên công tác. Hàn Quốc cũng từng bước mở rộng chế độ tuyển dụng mở đối với các vị trí quản lý cấp cao trong khu vực công.</p>
+            </div>
+
+            <h4 class="text-lg font-bold mt-4 mb-2 italic" id="c2-2-4">2.2.4. Tăng cường hiệu quả trong cải cách tài chính công</h4>
+            <div class="indent">
+                <p>Hàn Quốc đẩy mạnh cải cách tài chính công nhằm khắc phục những hạn chế trong quản lý ngân sách và nâng cao hiệu quả chi tiêu công. Chính phủ từng bước chuyển từ phương thức quản lý ngân sách truyền thống sang quản lý ngân sách dựa trên kết quả thực hiện nhiệm vụ, gắn việc phân bổ nguồn lực với hiệu quả hoạt động của các cơ quan nhà nước. Từ những năm 2000, Hàn Quốc triển khai nhiều công cụ quản lý tài chính hiện đại như Hệ thống quản lý hiệu quả hoạt động, chế độ ngân sách trung hạn và cơ chế đánh giá chương trình chi tiêu công.</p>
+                <p>Bên cạnh đó, Hàn Quốc đẩy mạnh ứng dụng công nghệ thông tin trong quản lý tài chính công. Năm 2007, Chính phủ đưa vào vận hành Hệ thống Quản lý Tài chính số quốc gia (dBrain), cho phép quản lý tập trung các hoạt động lập dự toán, phân bổ, thực hiện và quyết toán ngân sách trên môi trường điện tử. Hệ thống này góp phần nâng cao tính minh bạch, tăng cường khả năng giám sát và giảm chi phí quản lý tài chính công.</p>
+            </div>
+
+            <h4 class="text-lg font-bold mt-4 mb-2 italic" id="c2-2-5">2.2.5. Tiên phong xây dựng Chính phủ điện tử và Chính phủ số</h4>
+            <div class="indent">
+                <p>Xây dựng và phát triển Chính phủ điện tử, Chính phủ số là một trong những nội dung nổi bật nhất của quá trình cải cách hành chính nhà nước ở Hàn Quốc. Hàn Quốc là một trong những quốc gia đầu tiên triển khai CPĐT ở châu Á. Tới đầu thập niên 2000, nước này đã đưa vào vận hành hệ thống e-Government Service (hệ thống chính phủ điện tử toàn quốc), phục vụ hơn 100 dịch vụ công phổ biến.</p>
+                <p>Một dấu mốc quan trọng là việc triển khai Cổng dịch vụ công Government24, cho phép người dân thực hiện nhiều thủ tục hành chính trực tuyến trên một nền tảng thống nhất. Bên cạnh đó, Hàn Quốc cũng phát triển hệ thống mua sắm công điện tử KONEPS, nền tảng thông tin địa lý (NGIS), hệ thống tiếp nhận phản ánh của công dân (e-People).</p>
+                <p>Trong những năm gần đây, Hàn Quốc tiếp tục chuyển từ mô hình Chính phủ điện tử sang Chính phủ số. Chính phủ đẩy mạnh ứng dụng các công nghệ mới như dữ liệu lớn (Big Data), trí tuệ nhân tạo (AI), điện toán đám mây và phân tích dữ liệu trong hoạt động quản lý nhà nước và cung cấp dịch vụ công. Nhờ những nỗ lực cải cách này, Hàn Quốc nhiều lần được đánh giá là một trong những quốc gia có mức độ phát triển Chính phủ điện tử hàng đầu thế giới.</p>
+            </div>
+
+            <h3 class="text-xl font-bold mt-6 mb-3" id="c2-3">2.3. Đánh giá chung về công cuộc cải cách hành chính ở Hàn Quốc</h3>
+            
+            <h4 class="text-lg font-bold mt-4 mb-2 italic" id="c2-3-1">2.3.1. Những thành tựu nổi bật</h4>
+            <div class="indent">
+                <p><strong>Thứ nhất</strong>, cải cách hành chính đã góp phần xây dựng nền hành chính chuyên nghiệp, minh bạch và lấy người dân làm trung tâm. Việc cắt giảm các quy định hành chính không cần thiết đã tạo điều kiện thuận lợi cho người dân, doanh nghiệp.</p>
+                <p><strong>Thứ hai</strong>, góp phần quan trọng vào sự phát triển kinh tế của Hàn Quốc. Một nền hành chính hiệu quả giúp giảm chi phí tuân thủ pháp luật, cải thiện môi trường đầu tư kinh doanh. Từ một quốc gia có thu nhập thấp, Hàn Quốc đã vươn lên thành nền kinh tế phát triển với GDP bình quân đầu người đạt trên 36.000 USD vào năm 2024.</p>
+                <p><strong>Thứ ba</strong>, Hàn Quốc đã xây dựng thành công đội ngũ công chức có trình độ chuyên môn cao. Hệ thống tuyển dụng cạnh tranh, cơ chế đánh giá theo kết quả công việc đã nâng cao chất lượng nguồn nhân lực.</p>
+                <p><strong>Thứ tư</strong>, xây dựng thành công Chính phủ điện tử và từng bước phát triển Chính phủ số. Hệ thống như Government24, KONEPS, e-People đã giúp số hóa hầu hết hoạt động quản lý nhà nước.</p>
+                <p><strong>Cuối cùng</strong>, nâng cao tính công khai, minh bạch và hiệu quả sử dụng nguồn lực công.</p>
+            </div>
+
+            <h4 class="text-lg font-bold mt-4 mb-2 italic" id="c2-3-2">2.3.2. Một số hạn chế và thách thức</h4>
+            <div class="indent">
+                <p><strong>Thứ nhất</strong>, sự chênh lệch trong khả năng tiếp cận và sử dụng dịch vụ công số vẫn còn tồn tại giữa các nhóm dân cư, đặc biệt là người cao tuổi và khu vực nông thôn.</p>
+                <p><strong>Thứ hai</strong>, áp lực đổi mới và yêu cầu ngày càng cao đối với đội ngũ công chức đặt ra nhiều thách thức, gây áp lực tâm lý lớn khi phải thích ứng nhanh chóng với công nghệ mới.</p>
+                <p><strong>Thứ ba</strong>, mặc dù đã đẩy mạnh phân cấp, nhưng trong một số lĩnh vực quan trọng, quyền quyết định vẫn tập trung lớn ở chính quyền trung ương.</p>
+                <p><strong>Thứ tư</strong>, chi phí duy trì, nâng cấp và bảo đảm an toàn cho hệ thống Chính phủ số ngày càng lớn, đi kèm với nguy cơ mất an toàn thông tin mạng.</p>
+            </div>
+
+            <h4 class="text-lg font-bold mt-4 mb-2 italic" id="c2-3-3">2.3.3. Nguyên nhân của những hạn chế</h4>
+            <div class="indent">
+                <p>Sự phát triển nhanh chóng của khoa học công nghệ làm phát sinh khoảng cách số. Hơn nữa, cải cách hành chính là quá trình phức tạp, liên quan đến nhiều cơ quan nên việc phối hợp đôi khi gặp khó khăn. Ngoài ra, yêu cầu bảo đảm tính thống nhất quốc gia khiến trung ương vẫn phải nắm giữ một số quyền lực. Cuối cùng, việc vận hành hệ thống điện tử đòi hỏi nguồn lực khổng lồ để bảo mật và duy trì.</p>
+            </div>
+
+            <!-- CHƯƠNG 3 -->
+            <div class="page-break"></div>
+            <h2 class="text-2xl font-bold text-center uppercase mb-6 mt-10" id="chuong-3">Chương 3<br>GIÁ TRỊ THAM KHẢO VÀ KIẾN NGHỊ ĐỐI VỚI VIỆT NAM</h2>
+            
+            <h3 class="text-xl font-bold mt-6 mb-3" id="c3-1">3.1. Bài học kinh nghiệm từ thực tiễn cải cách hành chính nhà nước ở Hàn Quốc</h3>
+            <div class="indent">
+                <p><strong>Thứ nhất, cải cách hành chính cần được thực hiện đồng bộ, liên tục và có lộ trình rõ ràng:</strong> Quá trình cải cách không phải ngắn hạn. Từ cải cách thể chế đến xây dựng Chính phủ số đều được thực hiện theo lộ trình cụ thể. Việt Nam cần bảo đảm tính liên tục và gắn kết chặt chẽ giữa các lĩnh vực.</p>
+                <p><strong>Thứ hai, xây dựng bộ máy hành chính tinh gọn phải gắn với nâng cao hiệu quả hoạt động:</strong> Việc tinh giản bộ máy luôn phải gắn với mục tiêu nâng cao chất lượng phục vụ người dân, phân định rõ chức năng để tránh giảm đầu mối nhưng hiệu quả lại không cải thiện.</p>
+                <p><strong>Thứ ba, phát triển đội ngũ công chức dựa trên năng lực và kết quả:</strong> Cơ chế tuyển dụng cạnh tranh, đánh giá dựa trên hiệu quả công việc là bài học lớn để Việt Nam đổi mới công tác quản lý cán bộ, đề cao năng lực thực thi công vụ.</p>
+                <p><strong>Thứ tư, chuyển đổi số phải trở thành động lực quan trọng:</strong> Ứng dụng mạnh mẽ công nghệ thông tin. Việt Nam cần tiếp tục hoàn thiện cơ sở dữ liệu quốc gia, tăng cường liên thông dữ liệu và mở rộng dịch vụ công trực tuyến.</p>
+                <p><strong>Thứ năm, nâng cao tính minh bạch và trách nhiệm giải trình:</strong> Công khai thông tin, ứng dụng công nghệ số trong ngân sách, đấu thầu góp phần hạn chế tiêu cực và củng cố niềm tin của nhân dân.</p>
+            </div>
+
+            <h3 class="text-xl font-bold mt-6 mb-3" id="c3-2">3.2. Một số kiến nghị nhằm nâng cao hiệu quả cải cách hành chính nhà nước tại Việt Nam</h3>
+            
+            <h4 class="text-lg font-bold mt-4 mb-2 italic" id="c3-2-1">3.2.1. Tiếp tục hoàn thiện sắp xếp bộ máy hành chính tinh gọn, hiệu lực</h4>
+            <div class="indent">
+                <p>Hiện nay, Việt Nam đang thực hiện chủ trương sắp xếp đơn vị hành chính và tinh gọn bộ máy. Tuy nhiên, tại một số cơ quan vẫn còn tình trạng chồng chéo chức năng. Do đó, cần tiếp tục rà soát, kiên quyết cắt giảm các đầu mối trung gian không cần thiết, đồng thời xác định rõ trách nhiệm của từng cơ quan, đơn vị và cá nhân.</p>
+            </div>
+
+            <h4 class="text-lg font-bold mt-4 mb-2 italic" id="c3-2-2">3.2.2. Đổi mới cơ chế đánh giá năng lực cán bộ, công chức</h4>
+            <div class="indent">
+                <p>Một trong những hạn chế hiện nay là việc đánh giá cán bộ còn mang tính hình thức. Việt Nam cần xây dựng hệ thống đánh giá dựa trên sản phẩm công việc và mức độ hoàn thành nhiệm vụ cụ thể; gắn kết quả đánh giá với công tác bổ nhiệm, khen thưởng và có cơ chế sàng lọc những người năng lực yếu.</p>
+            </div>
+
+            <h4 class="text-lg font-bold mt-4 mb-2 italic" id="c3-2-3">3.2.3. Đẩy nhanh đồng bộ hóa và kết nối cơ sở dữ liệu quốc gia</h4>
+            <div class="indent">
+                <p>Cần đẩy mạnh kết nối, chia sẻ dữ liệu giữa các bộ, ngành và địa phương nhằm thực hiện nguyên tắc "người dân chỉ cung cấp thông tin một lần". Đây là giải pháp quan trọng để giảm giấy tờ và nâng cao chất lượng dịch vụ công.</p>
+            </div>
+
+            <h4 class="text-lg font-bold mt-4 mb-2 italic" id="c3-2-4">3.2.4. Lấy sự hài lòng của người dân làm thước đo hiệu quả cải cách</h4>
+            <div class="indent">
+                <p>Việc đánh giá không nên chỉ dựa vào số lượng thủ tục được cắt giảm mà cần chú trọng đến trải nghiệm thực tế của người dân. Các cơ quan cần thường xuyên khảo sát mức độ hài lòng, xem đây là căn cứ quan trọng để xem xét trách nhiệm người đứng đầu.</p>
+            </div>
+        </div>
+
+        <!-- PHẦN KẾT LUẬN -->
+        <div class="page-break pt-10" id="ket-luan">
+            <h2 class="text-2xl font-bold text-center uppercase mb-6 mt-10">PHẦN KẾT LUẬN</h2>
+            <div class="indent">
+                <p>Cải cách hành chính nhà nước là một trong những yếu tố quan trọng góp phần nâng cao hiệu lực, hiệu quả quản lý nhà nước và thúc đẩy phát triển kinh tế – xã hội. Qua nghiên cứu thực tiễn cải cách hành chính nhà nước ở Hàn Quốc, có thể thấy quốc gia này đã triển khai cải cách một cách toàn diện trên các lĩnh vực như cải cách thể chế, tổ chức bộ máy hành chính nhà nước, chế độ công vụ, tài chính công và xây dựng Chính phủ điện tử, Chính phủ số.</p>
+                <p>Nhờ quá trình cải cách được thực hiện liên tục và đồng bộ, Hàn Quốc đã xây dựng được nền hành chính hiện đại, nâng cao chất lượng đội ngũ công chức, tăng cường tính minh bạch trong quản lý nhà nước và trở thành một trong những quốc gia đi đầu về Chính phủ điện tử, Chính phủ số trên thế giới. Bên cạnh những kết quả đạt được, quá trình cải cách hành chính của Hàn Quốc vẫn còn một số hạn chế nhất định, đòi hỏi tiếp tục hoàn thiện trong thời gian tới.</p>
+                <p>Từ kinh nghiệm của Hàn Quốc, Việt Nam có thể tham khảo nhiều giá trị quan trọng như thực hiện cải cách hành chính đồng bộ, xây dựng bộ máy tinh gọn gắn với hiệu quả hoạt động, nâng cao chất lượng đội ngũ công chức, đẩy mạnh chuyển đổi số và tăng cường tính công khai, minh bạch trong quản lý nhà nước. Việc nghiên cứu và vận dụng phù hợp những kinh nghiệm này sẽ góp phần nâng cao hiệu quả cải cách hành chính, đáp ứng yêu cầu xây dựng nền hành chính chuyên nghiệp, hiện đại và phục vụ ở Việt Nam hiện nay.</p>
+            </div>
+        </div>
+
+        <!-- TÀI LIỆU THAM KHẢO -->
+        <div class="page-break pt-10 mb-20" id="tai-lieu">
+            <h2 class="text-2xl font-bold text-center uppercase mb-6">TÀI LIỆU THAM KHẢO</h2>
+            <div class="pl-4">
+                <p class="mb-2">[1]. Chính phủ (2021), <em>Nghị quyết số 76/NQ-CP ngày 15/7/2021 ban hành Chương trình tổng thể cải cách hành chính nhà nước giai đoạn 2021–2030</em>.</p>
+                <p class="mb-2">[2]. Nguyễn Hữu Hải (chủ biên) (2016), <em>Cải cách hành chính nhà nước: Lý luận và thực tiễn</em>, Nhà xuất bản Chính trị Quốc gia Sự thật, Hà Nội.</p>
+                <p class="mb-2">[3]. Học viện Hành chính Quốc gia, <em>Chuyên đề 8: Cải cách hành chính nhà nước</em>.</p>
+                <p class="mb-2">[4]. Tạp chí Quản lý nhà nước, <em>Xây dựng nhà nước kiến tạo phát triển của Hàn Quốc và kinh nghiệm đối với Việt Nam</em>.</p>
+                <p class="mb-2">[5]. Viện Nghiên cứu Chính sách và Phát triển Truyền thông, <em>Cải cách bộ máy hành chính – Những bài học cho Việt Nam từ Hàn Quốc</em>, link &lt;https://vpdf.org.vn/nghien-cuu-trao-doi/cai-cach-bo-may-hanh-chinh-nhung-bai-hoc-cho-viet-nam-tu-han-quoc2.html&gt;, truy cập ngày 09/06/2026.</p>
+                <p class="mb-2">[6]. Báo Công an nhân dân, <em>Kinh nghiệm cải cách hành chính của Hàn Quốc</em>, link &lt;https://cand.vn/kinh-nghiem-cai-cach-hanh-chinh-han-quoc-post453088.html&gt;, truy cập ngày 09/06/2026.</p>
+                <p class="mb-2">[7]. SeoulStart, <em>Hệ thống chính trị Hàn Quốc</em>, link &lt;https://seoulstart.com/vi/guides/korean-political-system-decoded&gt;, truy cập ngày 09/06/2026.</p>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
